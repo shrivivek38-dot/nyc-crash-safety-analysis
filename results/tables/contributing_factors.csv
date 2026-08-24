@@ -1,0 +1,66 @@
+Contributing_Factor,Crash_Count,Injuries,Fatalities,Fatality_per_1000_crashes
+Driver Inattention/Distraction,567693,207728.0,501.0,0.8825192489602655
+Failure to Yield Right-of-Way,154504,82309.0,329.0,2.129394708227619
+Following Too Closely,145833,65050.0,28.0,0.19200043885814597
+Other Vehicular,110649,35992.0,53.0,0.47899212826143933
+Backing Unsafely,90954,11949.0,48.0,0.5277392967873871
+Passing or Lane Usage Improper,79882,19579.0,56.0,0.7010340251871511
+Passing Too Closely,67731,7453.0,3.0,0.044292864419542013
+Turning Improperly,65092,16048.0,28.0,0.4301603883733792
+Fatigued/Drowsy,59513,16477.0,3.0,0.05040915430242132
+Unsafe Lane Changing,52175,13867.0,21.0,0.4024916147580259
+Traffic Control Disregarded,50322,37055.0,332.0,6.597512022574619
+Driver Inexperience,44681,15457.0,82.0,1.8352319777981692
+Unsafe Speed,42303,30906.0,492.0,11.630380824055031
+Alcohol Involvement,28463,14394.0,128.0,4.497066366862242
+Pavement Slippery,26297,10354.0,22.0,0.8365973304939727
+Lost Consciousness,26181,4809.0,65.0,2.4827164737786944
+Reaction to Uninvolved Vehicle,26088,10832.0,13.0,0.4983134007973014
+View Obstructed/Limited,19288,8735.0,29.0,1.5035255080879304
+Prescription Medication,18484,3717.0,9.0,0.48690759575849385
+Outside Car Distraction,16121,4850.0,8.0,0.49624713107127355
+Oversized Vehicle,15774,1563.0,8.0,0.5071636870800051
+Pedestrian/Bicyclist/Other Pedestrian Error/Confusion,15164,12316.0,121.0,7.979424953838037
+Aggressive Driving/Road Rage,13437,6147.0,26.0,1.934955719282578
+Physical Disability,11671,7234.0,37.0,3.170251049610145
+Passenger Distraction,10269,5586.0,54.0,5.25854513584575
+Brakes Defective,8158,4622.0,0.0,0.0
+Fell Asleep,7102,3345.0,12.0,1.6896648831315122
+Obstruction/Debris,5574,1685.0,10.0,1.794043774668102
+Glare,4980,2601.0,6.0,1.2048192771084338
+Failure to Keep Right,4261,1504.0,7.0,1.6428068528514432
+Steering Failure,3428,1189.0,1.0,0.2917152858809801
+Other Electronic Device,3028,832.0,3.0,0.9907529722589168
+Tire Failure/Inadequate,2951,1138.0,3.0,1.0166045408336157
+Pavement Defective,2896,1165.0,12.0,4.143646408839778
+Illness,2604,566.0,0.0,0.0
+Illnes,2057,1881.0,60.0,29.16869227029655
+Animals Action,1802,398.0,1.0,0.5549389567147613
+Reaction to Other Uninvolved Vehicle,1716,324.0,0.0,0.0
+Lane Marking Improper/Inadequate,1666,395.0,0.0,0.0
+Driverless/Runaway Vehicle,1605,382.0,5.0,3.115264797507788
+Traffic Control Device Improper/Non-Working,1540,1041.0,0.0,0.0
+Accelerator Defective,1313,687.0,1.0,0.7616146230007617
+Drugs (illegal),1051,779.0,9.0,8.563273073263558
+Cell Phone (hand-Held),700,362.0,0.0,0.0
+Drugs (Illegal),543,240.0,3.0,5.524861878453039
+Cell Phone (hands-free),342,122.0,0.0,0.0
+Tow Hitch Defective,286,47.0,1.0,3.4965034965034967
+Other Lighting Defects,275,155.0,2.0,7.2727272727272725
+Tinted Windows,270,176.0,3.0,11.11111111111111
+Headlights Defective,231,136.0,0.0,0.0
+Using On Board Navigation Device,188,80.0,0.0,0.0
+Vehicle Vandalism,180,46.0,0.0,0.0
+Eating or Drinking,167,79.0,0.0,0.0
+80,126,34.0,0.0,0.0
+Shoulders Defective/Improper,122,70.0,0.0,0.0
+Cell Phone (hand-held),101,41.0,0.0,0.0
+Windshield Inadequate,98,40.0,0.0,0.0
+Texting,61,20.0,0.0,0.0
+36,57,25.0,0.0,0.0
+Listening/Using Headphones,42,35.0,0.0,0.0
+37,32,33.0,0.0,0.0
+1,26,11.0,0.0,0.0
+52,24,25.0,0.0,0.0
+35,14,5.0,0.0,0.0
+70,4,2.0,0.0,0.0

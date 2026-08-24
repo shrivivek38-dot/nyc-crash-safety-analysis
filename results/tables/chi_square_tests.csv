@@ -1,0 +1,3 @@
+Test,Chi_Square,Degrees_of_Freedom,P_Value,Cramers_V
+Time Period vs Crash Severity,8372.956393030525,6,0.0,0.042952581784092406
+Borough vs Crash Severity,6441.633750477268,8,0.0,0.04518095319671083
